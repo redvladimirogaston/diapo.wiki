@@ -1,0 +1,1 @@
+### _Description_: As a customer i want to purchase one item for pay for it with my credit card.
